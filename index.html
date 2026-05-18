@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Parts - Panel de Administración</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Contenedor General con CSS Grid -->
+    <div class="dashboard-container">
+        
+        <!-- BARRA LATERAL (Sidebar) -->
+        <aside class="sidebar" role="navigation" aria-label="Menú principal de Apex Parts">
+            <div class="sidebar-brand">
+                <h2>Apex Parts</h2>
+                <span>Gestión de Inventario</span>
+            </div>
+            <nav class="sidebar-menu">
+                <a href="#" class="menu-item active" aria-current="page">
+                    <span class="icon" aria-hidden="true">📊</span> Dashboard
+                </a>
+                <a href="#" class="menu-item">
+                    <span class="icon" aria-hidden="true">📦</span> Inventario
+                </a>
+                <a href="#" class="menu-item">
+                    <span class="icon" aria-hidden="true">💰</span> Ventas
+                </a>
+                <a href="#" class="menu-item">
+                    <span class="icon" aria-hidden="true">👥</span> Clientes
+                </a>
+                <a href="#" class="menu-item">
+                    <span class="icon" aria-hidden="true">⚙️</span> Configuración
+                </a>
+            </nav>
+        </aside>
+
+        <!-- ENCABEZADO SUPERIOR (Header) -->
+        <header class="header" role="banner">
+            <div class="header-search">
+                <span class="search-icon" aria-hidden="true">🔍</span>
+                <input type="search" placeholder="Buscar productos, referencias..." aria-label="Buscar en el inventario">
+            </div>
+            <div class="header-profile">
+                <span class="notification-badge" role="button" aria-label="Notificaciones de Apex Parts" tabindex="0">🔔</span>
+                <div class="profile-info">
+                    <span class="profile-name">Administrador</span>
+                    <span class="profile-role">Panel Central</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- ÁREA PRINCIPAL (Main Content) -->
+        <main class="main-content" role="main">
+            
+            <!-- Componente: Tarjetas de Resumen (Flexbox) -->
+            <section class="cards-grid" aria-label="Resumen de rendimiento comercial">
+                <div class="card" tabindex="0">
+                    <div class="card-header">
+                        <h3>Total Ventas</h3>
+                        <span class="card-icon">💰</span>
+                    </div>
+                    <div class="card-value">$4,250,000</div>
+                    <div class="card-trend positive">▲ +12.5% este mes</div>
+                </div>
+
+                <div class="card" tabindex="0">
+                    <div class="card-header">
+                        <h3>Productos Activos</h3>
+                        <span class="card-icon">📦</span>
+                    </div>
+                    <div class="card-value">148</div>
+                    <div class="card-trend positive">Unidades en stock</div>
+                </div>
+
+                <div class="card" tabindex="0">
+                    <div class="card-header">
+                        <h3>Órdenes Pendientes</h3>
+                        <span class="card-icon">⏳</span>
+                    </div>
+                    <div class="card-value">12</div>
+                    <div class="card-trend negative">▼ 3 por despachar</div>
+                </div>
+            </section>
+
+            <!-- Componente: Tabla de Datos de Inventario -->
+            <section class="table-section" aria-label="Últimas actualizaciones de inventario de Apex Parts">
+                <div class="table-header">
+                    <h3>Componentes en Stock Reciente</h3>
+                    <button class="btn-action">Ver todo</button>
+                </div>
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Componente / Producto</th>
+                                <th scope="col">Categoría</th>
+                                <th scope="col">Precio</th>
+                                <th scope="col">Stock</th>
+                                <th scope="col">Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Kit de Escape de Alto Rendimiento</td>
+                                <td>Motor / Escape</td>
+                                <td>$850,000</td>
+                                <td>5 u.</td>
+                                <td><span class="status stock">Disponible</span></td>
+                            </tr>
+                            <tr>
+                                <td>Carburador de Competencia 38mm</td>
+                                <td>Admisión</td>
+                                <td>$1,200,000</td>
+                                <td>2 u.</td>
+                                <td><span class="status low-stock">Bajo Stock</span></td>
+                            </tr>
+                            <tr>
+                                <td>Kit de Pintura Personalizada (Mate)</td>
+                                <td>Acabados</td>
+                                <td>$450,000</td>
+                                <td>0 u.</td>
+                                <td><span class="status no-stock">Agotado</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER INFORMATIVO -->
+        <footer class="footer" role="contentinfo">
+            <p>&copy; 2026 Apex Parts - Sistema de Gestión Interna.</p>
+            <p>Diseñado con CSS Grid y Flexbox nativo.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
